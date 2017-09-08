@@ -1,5 +1,3 @@
-# [WIP] Usage
-
 ## install
 add your Gemfile
 `gem 'senju_kan_non'`
